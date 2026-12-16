@@ -1,7 +1,5 @@
 # XAO DAO Membership Snapshot
 
-**Live page:** [https://building-it-higher.github.io/xao-membership-snapshot/](https://building-it-higher.github.io/xao-membership-snapshot/)
-
 Browser-only tool that makes **XAO DAO membership NFT holder data** easy to pull from a public Clio node.
 
 Created by **[@Handy_4ndy](https://github.com/Handy_4ndy)** so anyone can grab a live snapshot without a lookup form or backend.
